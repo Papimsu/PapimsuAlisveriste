@@ -5,8 +5,8 @@
   "ok": 0,
   "failed": 0,
   "out_of_stock": 0,
-  "last_run_utc": "2026-12-03T09:45:36+00:00",
-  "last_run_tr": "03.12.2026 12:45",
+  "last_run_utc": "2026-12-04T07:01:59+00:00",
+  "last_run_tr": "04.12.2026 10:01",
   "circuit_breaker_tripped": {
     "www.amazon.com.tr": true
   },
